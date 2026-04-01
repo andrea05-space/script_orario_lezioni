@@ -1,0 +1,5 @@
+config.json
+.orari_hash
+orari_unisalento.ics
+orari_*.ics
+__pycache__/
